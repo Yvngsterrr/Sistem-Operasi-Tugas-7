@@ -1,4 +1,4 @@
-# Praktikum Sistem Operasi - Pertemuan 8
+# Praktikum 8 Sistem Operasi 
 **Topik:** Pemrograman Script Shell Bash (Bagian 1)  
 **Nama:** Nik Isa bin Nik Hazim  
 **NIM:** 03041382631180  
